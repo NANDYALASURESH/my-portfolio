@@ -106,7 +106,7 @@ const Portfolio = () => {
       tech: ['React.js', 'Node.js', 'MongoDB', 'Express.js'],
       category: 'Web App',
       github: '#',
-      demo: '#',
+      demo: 'https://master-mind-hwe81mn9b-sureshs-projects-460bee00.vercel.app',
       status: 'Completed'
     },
     {
@@ -117,7 +117,7 @@ const Portfolio = () => {
       tech: ['React.js', 'CSS3', 'JavaScript', 'Framer Motion'],
       category: 'Web App',
       github: '#',
-      demo: '#',
+      demo: 'https://my-portfolio-topaz-six-xt0w0bx2c3.vercel.app',
       status: 'Completed'
     }
   ];
@@ -749,7 +749,7 @@ const Portfolio = () => {
       </section>
 
       {/* Resume Section */}
-      <section className={darkMode ? 'bg-slate-800/50' : 'bg-slate-50/50'}>
+      <section id="resume" className={darkMode ? 'bg-slate-800/50' : 'bg-slate-50/50'}>
         <div className="max-w-4xl mx-auto px-4 text-center">
           <motion.div
             initial="hidden"
